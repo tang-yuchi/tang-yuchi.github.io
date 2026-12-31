@@ -23,7 +23,7 @@ repository               : "tang-yuchi/tang-yuchi.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile_.png"
   name             : "TANG Yuchi"
   pronouns         : "he/his/him"  
   bio              : "PhD researcher in Explainable AI for human well-being"
