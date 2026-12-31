@@ -26,7 +26,7 @@ and the development and evaluation of the related computational methodologies.
 Research and technical work addressing practical problems in healthcare and energy, 
 spanning simulation-based studies, data engineering and analysis, and software development and deployment.
 
-## [Record](/record/)
+### [Record](/record/)
 
 A consolidated list of publications, presentations, posters, and other professional outputs arising from the work presented in [Foundations](/foundations/) and [Applied](/applied/).
 
