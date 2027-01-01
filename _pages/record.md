@@ -33,16 +33,10 @@ author_profile: true
 ## Other Technical Contributions
 
 - <a id="s2"></a> **[S2]** Data-driven building cooling optimisation system (2022).  
-  As a Research Assistant at the Energy Research Institute @ NTU (ERI@N), Singapore, 
-  I contributed to system development, including machine learning-based thermal comfort 
-  prediction and its integration with model predictive control.
-  The system was tested in an operational commercial building.
+  Research Assistant, Energy Research Institute @ NTU (ERI@N), Singapore.
 
-- <a id="s1"></a> **[S1]** Data-driven revenue optimisation for virtual power plants (2022).  
-  As a Research Assistant at the Energy Internet Research Institute, Tsinghua University, 
-  I contributed to the evaluation of an LSTM-based electricity price forecasting model.
-  The model was subsequently integrated into a reinforcement learning framework, 
-  with a technical report delivered to an industry partner.
+- <a id="s1"></a> **[S1]** Electricity Market Carbon Trading & Self-Response Algorithm for Virtual Power Plant (2022).  
+  Research Assistant, Energy Internet Research Institute, Tsinghua University.
 
 ## Credentials & Honours
 
