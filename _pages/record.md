@@ -30,10 +30,22 @@ author_profile: true
 
 - <a id="p5"></a> **[P5]** This study explores emergency care utilisation among older adults through predictive modelling of large-scale healthcare data.
 
-## Software, Systems and Research Resources
+## Other Technical Contributions
 
-- <a id="s3"></a> **[S3]** Data-driven building cooling optimisation system. Contributed to system development and real-world testing as a Research Assistant at ERI@N, Singapore (2022).
+- <a id="s2"></a> **[S2]** Data-driven building cooling optimisation system (2022).  
+  As a Research Assistant at the Energy Research Institute @ NTU (ERI@N), Singapore, 
+  I contributed to system development, including machine learning-based thermal comfort 
+  prediction and its integration with model predictive control.
+  The system was tested in an operational commercial building.
 
-## Professional Activities and Recognition
+- <a id="s1"></a> **[S1]** Data-driven revenue optimisation for virtual power plants (2022).  
+  As a Research Assistant at the Energy Internet Research Institute, Tsinghua University, 
+  I contributed to the evaluation of an LSTM-based electricity price forecasting model.
+  The model was subsequently integrated into a reinforcement learning framework, 
+  with a technical report delivered to an industry partner.
+
+## Credentials & Honours
 
 - <a id="a1"></a> **[A1]** Associate Fellow of the Higher Education Academy (AFHEA).
+  Professional recognition by Advance HE for effective practice in teaching and supporting learning in higher education.
+  [Fellowship Information](https://advance-he.ac.uk/fellowship/associate-fellowship/)
