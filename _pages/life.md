@@ -4,24 +4,24 @@ permalink: /life/
 author_profile: true
 ---
 
-![Paris at night](/images/effel.webp)
+![Paris at night](/images/effel.jpg)
 
 *A night by the Seine.*
 
 ---
 
-![Cats Protection](/images/cat_charity.webp)
+![Cats Protection](/images/cat_charity.jpg)
 
 *Every cat deserves a home.*
 
 ---
 
-![A little sheep in the countryside](/images/sheep.webp)
+![A little sheep](/images/sheep.jpg)
 
 *Making new friends in the countryside.*
 
 ---
 
-![Pool table](/images/snook.webp)
+![Pool table](/images/snook.jpg)
 
 *A different kind of optimisation problem.*
