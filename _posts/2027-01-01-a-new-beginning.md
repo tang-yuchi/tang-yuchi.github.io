@@ -21,7 +21,7 @@ We can make a difference, even just by continuous struggling in our daily life.
 Unprecedented technologies, sociological theories, and a history of human civilization spanning a thousand years can be used to equip ourselves. 
 Athough these tools are still costly to some people in the world, the trend is there. 
 
-we are beliving on it. 
+We are beliving on it. 
 People are commemorating individuals like 谭秦东 (Tan Qindong, a doctor who sacrificed his life while fighting against an unscrupulous health-product vendor).
 Countless geeks are open-sourcing their creativity.
 A significant number of people, working honestly and professionally, while firmly resisting exploitation in the workplace.
